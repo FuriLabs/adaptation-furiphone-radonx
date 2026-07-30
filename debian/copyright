@@ -1,6 +1,6 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Upstream-Name: adaptation-furiphone-radon
-Source: https://github.com/furilabs/adaptation-furiphone-radon
+Upstream-Name: adaptation-furiphone-radonx
+Source: https://github.com/furilabs/adaptation-furiphone-radonx
 
 Files: *
 Copyright: 2025 Bardia Moshiri <fakeshell@bardia.tech>

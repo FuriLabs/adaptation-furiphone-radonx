@@ -1,4 +1,4 @@
-Source: adaptation-furiphone-radon
+Source: adaptation-furiphone-radonx
 Maintainer: Bardia Moshiri <bardia@furilabs.com>
 Section: metapackages
 Priority: optional
@@ -7,35 +7,35 @@ Build-Depends: debhelper-compat (= 13),
                libwayland-dev,
                wayland-protocols,
 Standards-Version: 4.7.0
-Vcs-Browser: https://github.com/furilabs/adaptation-furiphone-radon
-Vcs-Git: https://github.com/furilabs/adaptation-furiphone-radon.git
+Vcs-Browser: https://github.com/furilabs/adaptation-furiphone-radonx
+Vcs-Git: https://github.com/furilabs/adaptation-furiphone-radonx.git
 
-Package: adaptation-furiphone-radon
+Package: adaptation-furiphone-radonx
 Provides: adaptation-vendor-device
 Conflicts: adaptation-vendor-device
 Replaces: adaptation-vendor-device
 Architecture: arm64
-Pre-Depends: linux-bootimage-furiphone-radon,
-             linux-image-furiphone-radon,
-             radon-vendor-32,
+Pre-Depends: linux-bootimage-furiphone-radonx,
+             linux-image-furiphone-radonx,
+             radonx-vendor-32,
              mtk-wifi-manager,
 Depends: ${misc:Depends},
          adaptation-hybris-api32-phone,
-         adaptation-radon-configs,
+         adaptation-radonx-configs,
          pqcli,
          gsd-adapter,
          assistant-button,
          ofono-binder-plugin-ext-mtk,
-#         radon-factory-image,
-         radon-modem-image,
-Description: adaptation-furiphone-radon - meta
+#         radonx-factory-image,
+         radonx-modem-image,
+Description: adaptation-furiphone-radonx - meta
  FuriPhone FLX1 api32 adaptation metapackage
 
-Package: adaptation-radon-configs
+Package: adaptation-radonx-configs
 Architecture: arm64
-Pre-Depends: linux-bootimage-furiphone-radon,
-             linux-image-furiphone-radon,
-             radon-vendor-32,
+Pre-Depends: linux-bootimage-furiphone-radonx,
+             linux-image-furiphone-radonx,
+             radonx-vendor-32,
 Depends: ${misc:Depends}, ${shlibs:Depends},
          bsdextrautils,
          e2fsprogs,
@@ -43,4 +43,4 @@ Depends: ${misc:Depends}, ${shlibs:Depends},
          systemd-zram-generator,
          libgbinder-tools,
          libhybris-utils,
-Description: radon's adaptation configs
+Description: radonx's adaptation configs

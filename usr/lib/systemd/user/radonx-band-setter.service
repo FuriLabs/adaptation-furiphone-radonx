@@ -1,0 +1,6 @@
+[Unit]
+Description=radonx oneshot band setter
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/radonx-band-setter

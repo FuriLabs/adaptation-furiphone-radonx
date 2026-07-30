@@ -1,11 +1,11 @@
 [Unit]
-Description=Perform radon's startup initialization tasks
+Description=Perform radonx's startup initialization tasks
 Requires=lxc@android.service
 After=mtk-wmt-manager.service
 
 [Service]
 Type=oneshot
-ExecStart=/usr/libexec/radon-startup
+ExecStart=/usr/libexec/radonx-startup
 
 [Install]
 WantedBy=multi-user.target
