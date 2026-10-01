@@ -26,6 +26,7 @@ Depends: ${misc:Depends},
          gsd-adapter,
          assistant-button,
          ofono-binder-plugin-ext-mtk,
+         pulseaudio-module-audio-manager,
 #         radonx-factory-image,
          radonx-modem-image,
 Description: adaptation-furiphone-radonx - meta
